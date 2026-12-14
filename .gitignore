@@ -1,8 +1,28 @@
+# Môi trường ảo & cache Python
 .venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
+*.egg-info/
+
+# File môi trường, secret & dữ liệu nhạy cảm
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.json
+
+# Dữ liệu lớn / streaming / checkpoint / log
 checkpoint/
 data/scale_*/
 data/stream_live/
 *.log
+*.zip
+
+# File rác của Windows / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
